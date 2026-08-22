@@ -1,0 +1,5 @@
+sample.pdf
+prompt.md
+venv/
+__pycache__
+.env
