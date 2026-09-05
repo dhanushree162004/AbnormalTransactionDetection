@@ -1,0 +1,436 @@
+{
+  "binance": [
+    {
+      "feature": "transaction_count_total",
+      "pearson_r": 0.7277,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9518,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_outgoing_address",
+      "pearson_r": 0.7897,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9508,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count_sent",
+      "pearson_r": 0.7853,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9318,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_spent",
+      "pearson_r": 0.6658,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9173,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_address_sent",
+      "pearson_r": 0.7477,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8884,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "token_transfers",
+      "pearson_r": 0.7367,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8848,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "outbound_transfers",
+      "pearson_r": 0.7395,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8823,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "historic_usd_val",
+      "pearson_r": 0.6723,
+      "pearson_p": 0.0,
+      "spearman_r": 0.816,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_address_recv",
+      "pearson_r": 0.5513,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8152,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "inbound_transfers",
+      "pearson_r": 0.5592,
+      "pearson_p": 0.0,
+      "spearman_r": 0.809,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "ether_sent_out",
+      "pearson_r": 0.6522,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8071,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "usd_eth",
+      "pearson_r": 0.7806,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8007,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "ether_recv_in",
+      "pearson_r": 0.6432,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7893,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "token_contracts_count",
+      "pearson_r": 0.713,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7468,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    }
+  ],
+  "coinbase": [
+    {
+      "feature": "ether_sent_out",
+      "pearson_r": 0.8881,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8756,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "ether_recv_in",
+      "pearson_r": 0.8836,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8659,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "outbound_transfers",
+      "pearson_r": 0.481,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6416,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_address_sent",
+      "pearson_r": 0.4907,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6356,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "token_transfers",
+      "pearson_r": 0.4625,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6323,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count_sent",
+      "pearson_r": 0.4393,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6128,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_spent",
+      "pearson_r": 0.4473,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6046,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count",
+      "pearson_r": 0.4298,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6012,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_outgoing_address",
+      "pearson_r": 0.4014,
+      "pearson_p": 0.0,
+      "spearman_r": 0.5842,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_used",
+      "pearson_r": 0.3459,
+      "pearson_p": 0.0,
+      "spearman_r": 0.5053,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "usd_eth",
+      "pearson_r": 0.2915,
+      "pearson_p": 4e-06,
+      "spearman_r": 0.3911,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count_recv",
+      "pearson_r": 0.2006,
+      "pearson_p": 0.001749,
+      "spearman_r": 0.3504,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    }
+  ],
+  "huobi": [
+    {
+      "feature": "historic_usd_val",
+      "pearson_r": 0.7734,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8185,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_used",
+      "pearson_r": 0.4027,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8051,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "ether_sent_out",
+      "pearson_r": 0.4087,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7005,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "usd_eth",
+      "pearson_r": 0.5622,
+      "pearson_p": 0.0,
+      "spearman_r": 0.3065,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    }
+  ],
+  "kraken": [
+    {
+      "feature": "transaction_count",
+      "pearson_r": 0.8552,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9517,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_outgoing_address",
+      "pearson_r": 0.6587,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9375,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count_sent",
+      "pearson_r": 0.8738,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9299,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_incoming_address",
+      "pearson_r": 0.6674,
+      "pearson_p": 0.0,
+      "spearman_r": 0.9043,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_spent",
+      "pearson_r": 0.7795,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8892,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count_recv",
+      "pearson_r": 0.6425,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8844,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "usd_eth",
+      "pearson_r": 0.7606,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8837,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_used",
+      "pearson_r": 0.7472,
+      "pearson_p": 0.0,
+      "spearman_r": 0.6545,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "token_contracts_count",
+      "pearson_r": 0.4074,
+      "pearson_p": 0.0,
+      "spearman_r": 0.5003,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_address_recv",
+      "pearson_r": 0.807,
+      "pearson_p": 0.0,
+      "spearman_r": 0.4891,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "inbound_transfers",
+      "pearson_r": 0.8001,
+      "pearson_p": 0.0,
+      "spearman_r": 0.4867,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "token_tranfers",
+      "pearson_r": 0.8369,
+      "pearson_p": 0.0,
+      "spearman_r": 0.4726,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    }
+  ],
+  "kucoin": [
+    {
+      "feature": "transaction_count_sent",
+      "pearson_r": 0.8628,
+      "pearson_p": 0.0,
+      "spearman_r": 0.905,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "outbound_transfers",
+      "pearson_r": 0.8659,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8973,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_address_sent",
+      "pearson_r": 0.8701,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8951,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "transaction_count",
+      "pearson_r": 0.7015,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8798,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_outgoing_address",
+      "pearson_r": 0.7923,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8734,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_spent",
+      "pearson_r": 0.794,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8441,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "token_transfers",
+      "pearson_r": 0.8316,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8398,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "eth_fee_used",
+      "pearson_r": 0.6879,
+      "pearson_p": 0.0,
+      "spearman_r": 0.8299,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "usd_eth",
+      "pearson_r": 0.8517,
+      "pearson_p": 0.0,
+      "spearman_r": 0.7694,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "unique_address_recv",
+      "pearson_r": 0.756,
+      "pearson_p": 0.0,
+      "spearman_r": 0.588,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    },
+    {
+      "feature": "inbound_transfers",
+      "pearson_r": 0.7621,
+      "pearson_p": 0.0,
+      "spearman_r": 0.5821,
+      "spearman_p": 0.0,
+      "isSignificant": true
+    }
+  ]
+}
