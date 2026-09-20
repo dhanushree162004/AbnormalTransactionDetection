@@ -1,0 +1,7 @@
+sample.pdf
+prompt.md
+venv/
+__pycache__
+.env
+Dissertation Structure.pptx
+work_functional/.venv/

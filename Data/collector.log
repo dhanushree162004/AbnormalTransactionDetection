@@ -1,0 +1,325 @@
+2026-08-22 15:06:44,967 INFO Building binance with 33 address(es)
+2026-08-22 15:06:47,996 INFO [binance] Interval window 2017-07-05 -> 2021-12-22 blocks 3975331-13858106
+2026-08-22 15:06:47,996 INFO [binance] Interval address 1/33: 0x2e581a5ae722207aa59acd3939771e7c7052dd3d
+2026-08-22 15:06:51,425 INFO Wrote interval plotdata for binance / 0x2e581a5ae722207aa59acd3939771e7c7052dd3d
+2026-08-22 15:06:51,425 INFO [binance] Interval address 2/33: 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4
+2026-08-22 15:07:17,873 WARNING Splitting txlist window for 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4: 3975331-13858106
+2026-08-22 15:07:50,474 WARNING Splitting txlist window for 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4: 3975331-8916718
+2026-08-22 15:09:31,322 WARNING Splitting tokentx window for 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4: 3975331-13858106
+2026-08-22 15:10:14,753 INFO Wrote interval plotdata for binance / 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4
+2026-08-22 15:10:14,754 INFO [binance] Interval address 3/33: 0xd551234ae421e3bcba99a0da6d736074f22192ff
+2026-08-22 15:10:41,379 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-13858106
+2026-08-22 15:11:09,487 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-8916718
+2026-08-22 15:11:39,874 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-6446024
+2026-08-22 15:12:11,430 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-5210677
+2026-08-22 15:12:38,791 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4593005-5210677
+2026-08-22 15:13:04,759 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4593005-4901841
+2026-08-22 15:13:37,304 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4747424-4901841
+2026-08-22 15:14:09,420 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4824633-4901841
+2026-08-22 15:14:35,232 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4863238-4901841
+2026-08-22 15:14:59,873 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4863238-4882539
+2026-08-22 15:15:35,263 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4872889-4882539
+2026-08-22 15:16:22,606 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4877715-4882539
+2026-08-22 15:17:28,046 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4882540-4901841
+2026-08-22 15:17:52,247 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4882540-4892190
+2026-08-22 15:18:23,052 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4882540-4887365
+2026-08-22 15:19:20,926 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4887366-4892190
+2026-08-22 15:20:20,299 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4892191-4901841
+2026-08-22 15:20:44,311 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4892191-4897016
+2026-08-22 15:21:34,443 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4897017-4901841
+2026-08-22 15:22:24,329 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-5210677
+2026-08-22 15:22:48,650 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-5056259
+2026-08-22 15:23:17,534 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4979050
+2026-08-22 15:23:42,951 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4940446
+2026-08-22 15:24:10,131 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4921144
+2026-08-22 15:24:35,109 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4911493
+2026-08-22 15:25:00,290 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4906667
+2026-08-22 15:26:39,091 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4911494-4921144
+2026-08-22 15:27:04,184 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4911494-4916319
+2026-08-22 15:27:53,932 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4916320-4921144
+2026-08-22 15:28:57,260 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4921145-4940446
+2026-08-22 15:29:27,547 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4921145-4930795
+2026-08-22 15:30:43,527 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4930796-4940446
+2026-08-22 15:31:55,107 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4940447-4979050
+2026-08-22 15:32:22,556 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4940447-4959748
+2026-08-22 15:32:46,909 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4940447-4950097
+2026-08-22 15:33:56,149 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4950098-4959748
+2026-08-22 15:35:01,957 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4959749-4979050
+2026-08-22 15:35:41,158 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4959749-4969399
+2026-08-22 15:36:54,191 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4969400-4979050
+2026-08-22 15:37:55,568 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4979051-5056259
+2026-08-22 15:38:21,726 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4979051-5017655
+2026-08-22 15:38:47,042 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4979051-4998353
+2026-08-22 15:39:16,970 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4979051-4988702
+2026-08-22 15:40:17,769 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4988703-4998353
+2026-08-22 15:41:20,054 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4998354-5017655
+2026-08-22 15:41:58,756 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4998354-5008004
+2026-08-22 15:43:18,117 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5008005-5017655
+2026-08-22 15:44:30,027 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5017656-5056259
+2026-08-22 15:44:54,658 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5017656-5036957
+2026-08-22 15:45:19,206 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5017656-5027306
+2026-08-22 15:46:51,652 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5036958-5056259
+2026-08-22 15:47:19,453 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5036958-5046608
+2026-08-22 15:48:33,731 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5056260-5210677
+2026-08-22 15:49:00,386 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5056260-5133468
+2026-08-22 15:49:27,389 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5056260-5094864
+2026-08-22 15:49:56,019 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5056260-5075562
+2026-08-22 15:51:04,962 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5075563-5094864
+2026-08-22 15:52:20,389 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5094865-5133468
+2026-08-22 15:52:45,319 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5094865-5114166
+2026-08-22 15:54:06,266 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5114167-5133468
+2026-08-22 15:55:26,265 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5133469-5210677
+2026-08-22 15:55:52,771 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5133469-5172073
+2026-08-22 15:56:31,904 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5133469-5152771
+2026-08-22 15:57:29,499 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5152772-5172073
+2026-08-22 15:59:11,473 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5210678-6446024
+2026-08-22 15:59:42,370 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5210678-5828351
+2026-08-22 16:00:07,624 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5210678-5519514
+2026-08-22 16:00:32,009 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5210678-5365096
+2026-08-22 16:01:03,165 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5210678-5287887
+2026-08-22 16:01:39,867 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5210678-5249282
+2026-08-22 16:02:21,375 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5229981-5249282
+2026-08-22 16:03:25,668 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5249283-5287887
+2026-08-22 16:03:54,494 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5249283-5268585
+2026-08-22 16:04:59,165 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5268586-5287887
+2026-08-22 16:05:55,027 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5287888-5365096
+2026-08-22 16:06:19,758 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5287888-5326492
+2026-08-22 16:06:44,228 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5287888-5307190
+2026-08-22 16:07:36,095 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5297540-5307190
+2026-08-22 16:08:34,591 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5307191-5326492
+2026-08-22 16:08:59,460 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5307191-5316841
+2026-08-22 16:09:59,301 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5316842-5326492
+2026-08-22 16:10:54,724 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5326493-5365096
+2026-08-22 16:11:21,385 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5326493-5345794
+2026-08-22 16:11:46,754 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5326493-5336143
+2026-08-22 16:12:43,165 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5336144-5345794
+2026-08-22 16:13:35,733 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5345795-5365096
+2026-08-22 16:14:00,122 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 5345795-5355445
+2026-08-22 15:23:17,755 INFO Building binance with 33 address(es)
+2026-08-22 15:23:25,227 WARNING Failed to resolve collection start block; falling back to block 0
+2026-08-22 15:23:32,565 WARNING Failed to resolve collection end block; using an open-ended range
+2026-08-22 15:23:39,913 WARNING Current ETH price lookup failed; using a constant price of 1.0
+2026-08-22 15:23:39,914 INFO [binance] Interval window 2017-07-05 -> 2021-12-22 blocks 0-99999999
+2026-08-22 15:23:39,914 INFO [binance] Interval address 1/33: 0x2e581a5ae722207aa59acd3939771e7c7052dd3d
+2026-08-22 15:23:47,267 ERROR Failed to collect interval data for address 0x2e581a5ae722207aa59acd3939771e7c7052dd3d in binance
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1358, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1404, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1353, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1113, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1057, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1499, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/dhanushree/Thesis/Data/etherscan.py", line 88, in _request
+    with urlopen(url, timeout=self.timeout) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/dhanushree/Thesis/Data/build_dataset.py", line 834, in _collect_interval_exchange
+    day_metrics, plotdata1, plotdata2, plotdata3, plotdata6 = _summarize_address(
+                                                              ~~~~~~~~~~~~~~~~~~^
+        client,
+        ^^^^^^^
+    ...<5 lines>...
+        end_block=end_block,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dhanushree/Thesis/Data/build_dataset.py", line 349, in _summarize_address
+    balance_eth = Decimal(str(client.get_balance_eth(normalized)))
+                              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/dhanushree/Thesis/Data/etherscan.py", line 192, in get_balance_eth
+    data = self._request("account", "balance", address=address, tag="latest")
+  File "/Users/dhanushree/Thesis/Data/etherscan.py", line 99, in _request
+    raise EtherscanError(f"Etherscan request failed after {self.retries} attempts") from last_error
+etherscan.EtherscanError: Etherscan request failed after 3 attempts
+2026-08-22 15:23:47,278 INFO [binance] Interval address 2/33: 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4
+2026-08-22 15:23:54,617 ERROR Failed to collect interval data for address 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4 in binance
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1358, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1404, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1353, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1113, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1057, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/client.py", line 1499, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/dhanushree/Thesis/Data/etherscan.py", line 88, in _request
+    with urlopen(url, timeout=self.timeout) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/urllib/request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/dhanushree/Thesis/Data/build_dataset.py", line 834, in _collect_interval_exchange
+    day_metrics, plotdata1, plotdata2, plotdata3, plotdata6 = _summarize_address(
+                                                              ~~~~~~~~~~~~~~~~~~^
+        client,
+        ^^^^^^^
+    ...<5 lines>...
+        end_block=end_block,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/dhanushree/Thesis/Data/build_dataset.py", line 349, in _summarize_address
+    balance_eth = Decimal(str(client.get_balance_eth(normalized)))
+                              ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/dhanushree/Thesis/Data/etherscan.py", line 192, in get_balance_eth
+    data = self._request("account", "balance", address=address, tag="latest")
+  File "/Users/dhanushree/Thesis/Data/etherscan.py", line 99, in _request
+    raise EtherscanError(f"Etherscan request failed after {self.retries} attempts") from last_error
+etherscan.EtherscanError: Etherscan request failed after 3 attempts
+2026-08-22 15:23:54,622 INFO [binance] Interval address 3/33: 0xd551234ae421e3bcba99a0da6d736074f22192ff
+2026-08-22 15:42:15,353 INFO Building binance with 33 address(es)
+2026-08-22 15:42:17,481 INFO [binance] Interval window 2017-07-05 -> 2021-12-22 blocks 3975331-13858106
+2026-08-22 15:42:17,481 INFO [binance] Interval address 1/33: 0x2e581a5ae722207aa59acd3939771e7c7052dd3d
+2026-08-22 15:42:20,240 INFO Wrote interval plotdata for binance / 0x2e581a5ae722207aa59acd3939771e7c7052dd3d
+2026-08-22 15:42:20,240 INFO [binance] Interval address 2/33: 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4
+2026-08-22 15:42:42,091 WARNING Splitting txlist window for 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4: 3975331-13858106
+2026-08-22 15:43:01,614 WARNING Splitting txlist window for 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4: 3975331-8916718
+2026-08-22 15:44:00,623 WARNING Splitting tokentx window for 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4: 3975331-13858106
+2026-08-22 15:44:25,450 INFO Wrote interval plotdata for binance / 0xab83d182f3485cf1d6ccdd34c7cfef95b4c08da4
+2026-08-22 15:44:25,450 INFO [binance] Interval address 3/33: 0xd551234ae421e3bcba99a0da6d736074f22192ff
+2026-08-22 15:44:46,475 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-13858106
+2026-08-22 15:45:06,352 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-8916718
+2026-08-22 15:45:25,919 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-6446024
+2026-08-22 15:45:45,660 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 3975331-5210677
+2026-08-22 15:46:05,799 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4593005-5210677
+2026-08-22 15:46:25,454 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4593005-4901841
+2026-08-22 15:46:45,555 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4747424-4901841
+2026-08-22 15:47:05,716 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4824633-4901841
+2026-08-22 15:47:25,874 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4863238-4901841
+2026-08-22 15:47:45,240 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4863238-4882539
+2026-08-22 15:48:12,503 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4872889-4882539
+2026-08-22 15:48:48,862 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4877715-4882539
+2026-08-22 15:49:37,603 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4882540-4901841
+2026-08-22 15:49:56,721 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4882540-4892190
+2026-08-22 15:50:15,850 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4882540-4887365
+2026-08-22 15:50:57,258 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4887366-4892190
+2026-08-22 15:51:39,873 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4892191-4901841
+2026-08-22 15:51:59,173 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4892191-4897016
+2026-08-22 15:52:42,973 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4897017-4901841
+2026-08-22 15:53:22,990 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-5210677
+2026-08-22 15:53:42,324 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-5056259
+2026-08-22 15:54:01,508 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4979050
+2026-08-22 15:54:20,880 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4940446
+2026-08-22 15:54:40,423 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4921144
+2026-08-22 15:54:59,570 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4911493
+2026-08-22 15:55:19,005 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4901842-4906667
+2026-08-22 15:56:17,206 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4911494-4921144
+2026-08-22 15:56:36,433 WARNING Splitting txlist window for 0xd551234ae421e3bcba99a0da6d736074f22192ff: 4911494-4916319

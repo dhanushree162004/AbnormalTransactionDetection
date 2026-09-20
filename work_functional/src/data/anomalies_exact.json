@@ -1,0 +1,242 @@
+[
+  {
+    "id": "b_95",
+    "exchangeId": "binance",
+    "position": 95,
+    "date": "06 Apr 2021",
+    "actual": 5518692118.213546,
+    "predicted": 1860994200.0333712,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "b_110",
+    "exchangeId": "binance",
+    "position": 110,
+    "date": "21 Apr 2021",
+    "actual": 6740170387.503438,
+    "predicted": 2703914975.487145,
+    "status": "Pending",
+    "cluster": "Institutional Transfer"
+  },
+  {
+    "id": "b_111",
+    "exchangeId": "binance",
+    "position": 111,
+    "date": "22 Apr 2021",
+    "actual": 6987796785.061318,
+    "predicted": 2638365687.84129,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "b_115",
+    "exchangeId": "binance",
+    "position": 115,
+    "date": "26 Apr 2021",
+    "actual": 9355026337.006851,
+    "predicted": 2154435095.67929,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "b_116",
+    "exchangeId": "binance",
+    "position": 116,
+    "date": "27 Apr 2021",
+    "actual": 7302455105.693129,
+    "predicted": 2126623257.062159,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "b_238",
+    "exchangeId": "binance",
+    "position": 238,
+    "date": "27 Aug 2021",
+    "actual": 5119281406.906183,
+    "predicted": 1537444978.228952,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "c_26",
+    "exchangeId": "coinbase",
+    "position": 26,
+    "date": "27 Jan 2021",
+    "actual": 1598472951.295261,
+    "predicted": -77695846.99080828,
+    "status": "Pending",
+    "cluster": "High-Volume Spike"
+  },
+  {
+    "id": "c_27",
+    "exchangeId": "coinbase",
+    "position": 27,
+    "date": "28 Jan 2021",
+    "actual": 1284994251.889871,
+    "predicted": -92031425.09701633,
+    "status": "Pending",
+    "cluster": "High-Volume Spike"
+  },
+  {
+    "id": "c_29",
+    "exchangeId": "coinbase",
+    "position": 29,
+    "date": "30 Jan 2021",
+    "actual": 1372251387.8315215,
+    "predicted": -203147580.0105148,
+    "status": "Pending",
+    "cluster": "High-Volume Spike"
+  },
+  {
+    "id": "c_30",
+    "exchangeId": "coinbase",
+    "position": 30,
+    "date": "31 Jan 2021",
+    "actual": 2515186834.0328293,
+    "predicted": -188115234.0755805,
+    "status": "Pending",
+    "cluster": "High-Volume Spike"
+  },
+  {
+    "id": "c_31",
+    "exchangeId": "coinbase",
+    "position": 31,
+    "date": "01 Feb 2021",
+    "actual": 1123525029.5994546,
+    "predicted": -215202611.31235474,
+    "status": "Pending",
+    "cluster": "High-Volume Spike"
+  },
+  {
+    "id": "c_32",
+    "exchangeId": "coinbase",
+    "position": 32,
+    "date": "02 Feb 2021",
+    "actual": 1629151409.5701952,
+    "predicted": -124045923.28231184,
+    "status": "Pending",
+    "cluster": "High-Volume Spike"
+  },
+  {
+    "id": "c_36",
+    "exchangeId": "coinbase",
+    "position": 36,
+    "date": "06 Feb 2021",
+    "actual": 1539321785.256902,
+    "predicted": 22488910.436121836,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "h_153",
+    "exchangeId": "huobi",
+    "position": 153,
+    "date": "03 Jun 2021",
+    "actual": 2157481460.731159,
+    "predicted": 154401246.0110072,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "h_190",
+    "exchangeId": "huobi",
+    "position": 190,
+    "date": "10 Jul 2021",
+    "actual": 3781500094.891653,
+    "predicted": 212200700.93481535,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "h_241",
+    "exchangeId": "huobi",
+    "position": 241,
+    "date": "30 Aug 2021",
+    "actual": 2158789140.881101,
+    "predicted": 69729047.63272865,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "k_313",
+    "exchangeId": "kraken",
+    "position": 313,
+    "date": "10 Nov 2021",
+    "actual": 1216829600.3096132,
+    "predicted": 240133611.9266541,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "k_314",
+    "exchangeId": "kraken",
+    "position": 314,
+    "date": "11 Nov 2021",
+    "actual": 949110219.94809,
+    "predicted": 268664489.6087627,
+    "status": "Pending",
+    "cluster": "Omnibus Drainage"
+  },
+  {
+    "id": "k_320",
+    "exchangeId": "kraken",
+    "position": 320,
+    "date": "17 Nov 2021",
+    "actual": 1071110215.9314588,
+    "predicted": 372920546.3503126,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "k_327",
+    "exchangeId": "kraken",
+    "position": 327,
+    "date": "24 Nov 2021",
+    "actual": 1197649722.5624888,
+    "predicted": 401467253.41619205,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "k_329",
+    "exchangeId": "kraken",
+    "position": 329,
+    "date": "26 Nov 2021",
+    "actual": 1159876634.0806336,
+    "predicted": 365452014.62190264,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "k_333",
+    "exchangeId": "kraken",
+    "position": 333,
+    "date": "30 Nov 2021",
+    "actual": 1036943385.0090967,
+    "predicted": 348733973.2352564,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  },
+  {
+    "id": "k_275",
+    "exchangeId": "kucoin",
+    "position": 275,
+    "date": "03 Oct 2021",
+    "actual": 206606473.72508368,
+    "predicted": 104832591.25595295,
+    "status": "Pending",
+    "cluster": "Institutional Transfer"
+  },
+  {
+    "id": "k_295",
+    "exchangeId": "kucoin",
+    "position": 295,
+    "date": "23 Oct 2021",
+    "actual": 298664893.03991103,
+    "predicted": 107768101.62488632,
+    "status": "Pending",
+    "cluster": "Flash Crash Liquidation"
+  }
+]
