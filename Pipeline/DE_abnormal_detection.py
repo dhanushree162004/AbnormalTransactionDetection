@@ -41,7 +41,7 @@ class Population:
         self.cur_round = 1
         self.CR = CR
         self.get_object_function_value = object_func
-        # 初始化种群
+        # initialize population
         self.individuality = [np.array([random.uniform(self.min_range, self.max_range) for s in range(self.dimension)]) for tmp in range(size)]
         self.object_function_values = [self.get_object_function_value(v) for v in self.individuality]
         self.mutant = None
@@ -74,9 +74,9 @@ class Population:
     def print_best(self):
         m = min(self.object_function_values)
         i = self.object_function_values.index(m)
-        print("轮数：" + str(self.cur_round))
-        print("最佳个体：" + str(self.individuality[i]))
-        print("目标函数值：" + str(m))
+        print("Round: " + str(self.cur_round))
+        print("Best individual: " + str(self.individuality[i]))
+        print("Objective value: " + str(m))
 
     def evolution(self):
         while self.cur_round < self.rounds:
@@ -109,7 +109,7 @@ class attention(Layer):
 
 
 def model_lstm_att(time_steps, input_dim, n_units):
-    K.clear_session()  # 清除之前的模型，省得压满内存
+    K.clear_session()  # clear previous model to free memory
     model_input = Input(shape=(time_steps, input_dim))
     x = LSTM(n_units, return_sequences=True)(model_input)
     x = attention()(x)
@@ -180,7 +180,7 @@ def lstm(n_units=64, seq_len=10, batch_size=64):
         train_size = int(time_len*train_rate)
         trainX, trainY, testX, testY = data_split(data, train_rate=train_rate, seq_len=seq_len)
         scaled_data = data.copy()
-        # 对每一列特征进行归一化
+        # normalize each feature column
         scaler = []
         for j in range(n_features):
             temp_scaler = MinMaxScaler(feature_range=(0, 1))
@@ -199,7 +199,7 @@ def lstm(n_units=64, seq_len=10, batch_size=64):
         opt = optimizers.Adam()
         model.compile(optimizer=opt, loss='mse')
         history = model.fit(trainX1, trainY1, epochs=50, batch_size=batch_size, validation_data=(testX1, testY1), verbose=2, shuffle=False)
-        # 绘制历史数据
+        # plot training history
         if False:
             plt.figure(figsize=(10, 5))
             plt.grid(linestyle="--")
@@ -269,7 +269,7 @@ def lstm(n_units=64, seq_len=10, batch_size=64):
     return rmse_list, mae_list, mape_list
 
 def parameter_sensitivity(parameter, para_range):
-    rmse_list = [[] for i in range(len(exchanges))] #第一维表示不同交易所，第二位表示不同的参数对应的值
+    rmse_list = [[] for i in range(len(exchanges))] # dim0: exchanges, dim1: values per parameter
     mae_list = [[] for i in range(len(exchanges))]
     mape_list = [[] for i in range(len(exchanges))]
     for it in para_range:

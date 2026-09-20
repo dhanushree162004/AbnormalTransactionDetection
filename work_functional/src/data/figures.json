@@ -1,0 +1,752 @@
+[
+ {
+  "id": 1,
+  "category": "anomalies",
+  "categoryLabel": "3\u03c3 Anomaly Detection",
+  "title": "Binance \u2014 LSTM+Attention forecast with 3\u03c3 bounds",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/anomalies/lstm_prediction_binance_LSTM_attention_prediction.png",
+  "desc": "Predicted vs actual transaction amount with \u00b13\u03c3 bounds; points above the upper bound are flagged as abnormal."
+ },
+ {
+  "id": 2,
+  "category": "anomalies",
+  "categoryLabel": "3\u03c3 Anomaly Detection",
+  "title": "Coinbase \u2014 LSTM+Attention forecast with 3\u03c3 bounds",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/anomalies/lstm_prediction_coinbase_LSTM_attention_prediction.png",
+  "desc": "Predicted vs actual transaction amount with \u00b13\u03c3 bounds; points above the upper bound are flagged as abnormal."
+ },
+ {
+  "id": 3,
+  "category": "anomalies",
+  "categoryLabel": "3\u03c3 Anomaly Detection",
+  "title": "Huobi (HTX) \u2014 LSTM+Attention forecast with 3\u03c3 bounds",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/anomalies/lstm_prediction_huobi_LSTM_attention_prediction.png",
+  "desc": "Predicted vs actual transaction amount with \u00b13\u03c3 bounds; points above the upper bound are flagged as abnormal."
+ },
+ {
+  "id": 4,
+  "category": "anomalies",
+  "categoryLabel": "3\u03c3 Anomaly Detection",
+  "title": "Kraken \u2014 LSTM+Attention forecast with 3\u03c3 bounds",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/anomalies/lstm_prediction_kraken_LSTM_attention_prediction.png",
+  "desc": "Predicted vs actual transaction amount with \u00b13\u03c3 bounds; points above the upper bound are flagged as abnormal."
+ },
+ {
+  "id": 5,
+  "category": "anomalies",
+  "categoryLabel": "3\u03c3 Anomaly Detection",
+  "title": "KuCoin \u2014 LSTM+Attention forecast with 3\u03c3 bounds",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/anomalies/lstm_prediction_kucoin_LSTM_attention_prediction.png",
+  "desc": "Predicted vs actual transaction amount with \u00b13\u03c3 bounds; points above the upper bound are flagged as abnormal."
+ },
+ {
+  "id": 6,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Binance \u2014 GRU+Attention forecast",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/deep_learning/gru_gru_prediction_binance_GRU_attention_prediction.png",
+  "desc": "GRU+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 7,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Coinbase \u2014 GRU+Attention forecast",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/deep_learning/gru_gru_prediction_coinbase_GRU_attention_prediction.png",
+  "desc": "GRU+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 8,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Huobi (HTX) \u2014 GRU+Attention forecast",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/deep_learning/gru_gru_prediction_huobi_GRU_attention_prediction.png",
+  "desc": "GRU+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 9,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Kraken \u2014 GRU+Attention forecast",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/deep_learning/gru_gru_prediction_kraken_GRU_attention_prediction.png",
+  "desc": "GRU+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 10,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "KuCoin \u2014 GRU+Attention forecast",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/deep_learning/gru_gru_prediction_kucoin_GRU_attention_prediction.png",
+  "desc": "GRU+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 11,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Binance \u2014 LSTM+Attention forecast",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/deep_learning/lstm_lstm_prediction_binance_LSTM_attention_prediction.png",
+  "desc": "LSTM+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 12,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Coinbase \u2014 LSTM+Attention forecast",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/deep_learning/lstm_lstm_prediction_coinbase_LSTM_attention_prediction.png",
+  "desc": "LSTM+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 13,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Huobi (HTX) \u2014 LSTM+Attention forecast",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/deep_learning/lstm_lstm_prediction_huobi_LSTM_attention_prediction.png",
+  "desc": "LSTM+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 14,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Kraken \u2014 LSTM+Attention forecast",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/deep_learning/lstm_lstm_prediction_kraken_LSTM_attention_prediction.png",
+  "desc": "LSTM+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 15,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "KuCoin \u2014 LSTM+Attention forecast",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/deep_learning/lstm_lstm_prediction_kucoin_LSTM_attention_prediction.png",
+  "desc": "LSTM+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 16,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Binance \u2014 LSTM+Attention training loss",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/deep_learning/lstm_predictionbinance_LSTM_attention_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 17,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Binance \u2014 LSTM training loss",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/deep_learning/lstm_predictionbinance_LSTM_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 18,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Coinbase \u2014 LSTM+Attention training loss",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/deep_learning/lstm_predictioncoinbase_LSTM_attention_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 19,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Coinbase \u2014 LSTM training loss",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/deep_learning/lstm_predictioncoinbase_LSTM_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 20,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Huobi (HTX) \u2014 LSTM+Attention training loss",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/deep_learning/lstm_predictionhuobi_LSTM_attention_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 21,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Huobi (HTX) \u2014 LSTM training loss",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/deep_learning/lstm_predictionhuobi_LSTM_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 22,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Kraken \u2014 LSTM+Attention training loss",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/deep_learning/lstm_predictionkraken_LSTM_attention_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 23,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Kraken \u2014 LSTM training loss",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/deep_learning/lstm_predictionkraken_LSTM_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 24,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "KuCoin \u2014 LSTM+Attention training loss",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/deep_learning/lstm_predictionkucoin_LSTM_attention_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 25,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "KuCoin \u2014 LSTM training loss",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/deep_learning/lstm_predictionkucoin_LSTM_loss.png",
+  "desc": "Training loss curve over epochs."
+ },
+ {
+  "id": 26,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Binance \u2014 RNN+Attention forecast",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/deep_learning/rnn_rnn_prediction_binance_RNN_attention_prediction.png",
+  "desc": "RNN+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 27,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Coinbase \u2014 RNN+Attention forecast",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/deep_learning/rnn_rnn_prediction_coinbase_RNN_attention_prediction.png",
+  "desc": "RNN+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 28,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Huobi (HTX) \u2014 RNN+Attention forecast",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/deep_learning/rnn_rnn_prediction_huobi_RNN_attention_prediction.png",
+  "desc": "RNN+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 29,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Kraken \u2014 RNN+Attention forecast",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/deep_learning/rnn_rnn_prediction_kraken_RNN_attention_prediction.png",
+  "desc": "RNN+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 30,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "KuCoin \u2014 RNN+Attention forecast",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/deep_learning/rnn_rnn_prediction_kucoin_RNN_attention_prediction.png",
+  "desc": "RNN+Attention predicted vs actual transaction amount on the test split."
+ },
+ {
+  "id": 33,
+  "category": "baselines",
+  "categoryLabel": "Baselines",
+  "title": "Binance \u2014 SVR (RBF) forecast",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/baselines/binance_svr.png",
+  "desc": "SVR (RBF) baseline predicted vs actual transaction amount."
+ },
+ {
+  "id": 36,
+  "category": "baselines",
+  "categoryLabel": "Baselines",
+  "title": "Coinbase \u2014 SVR (RBF) forecast",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/baselines/coinbase_svr.png",
+  "desc": "SVR (RBF) baseline predicted vs actual transaction amount."
+ },
+ {
+  "id": 39,
+  "category": "baselines",
+  "categoryLabel": "Baselines",
+  "title": "Huobi (HTX) \u2014 SVR (RBF) forecast",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/baselines/huobi_svr.png",
+  "desc": "SVR (RBF) baseline predicted vs actual transaction amount."
+ },
+ {
+  "id": 42,
+  "category": "baselines",
+  "categoryLabel": "Baselines",
+  "title": "Kraken \u2014 SVR (RBF) forecast",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/baselines/kraken_svr.png",
+  "desc": "SVR (RBF) baseline predicted vs actual transaction amount."
+ },
+ {
+  "id": 45,
+  "category": "baselines",
+  "categoryLabel": "Baselines",
+  "title": "KuCoin \u2014 SVR (RBF) forecast",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/baselines/kucoin_svr.png",
+  "desc": "SVR (RBF) baseline predicted vs actual transaction amount."
+ },
+ {
+  "id": 46,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Binance \u2014 Batch size sensitivity",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/parameters/para_Batch size_binance.png",
+  "desc": "Effect of batch size on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 47,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Coinbase \u2014 Batch size sensitivity",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/parameters/para_Batch size_coinbase.png",
+  "desc": "Effect of batch size on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 48,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Huobi (HTX) \u2014 Batch size sensitivity",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/parameters/para_Batch size_huobi.png",
+  "desc": "Effect of batch size on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 49,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Kraken \u2014 Batch size sensitivity",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/parameters/para_Batch size_kraken.png",
+  "desc": "Effect of batch size on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 50,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "KuCoin \u2014 Batch size sensitivity",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/parameters/para_Batch size_kucoin.png",
+  "desc": "Effect of batch size on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 51,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Binance \u2014 Hidden units sensitivity",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/parameters/para_Number of hidden units_binance.png",
+  "desc": "Effect of hidden units on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 52,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Coinbase \u2014 Hidden units sensitivity",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/parameters/para_Number of hidden units_coinbase.png",
+  "desc": "Effect of hidden units on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 53,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Huobi (HTX) \u2014 Hidden units sensitivity",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/parameters/para_Number of hidden units_huobi.png",
+  "desc": "Effect of hidden units on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 54,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Kraken \u2014 Hidden units sensitivity",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/parameters/para_Number of hidden units_kraken.png",
+  "desc": "Effect of hidden units on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 55,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "KuCoin \u2014 Hidden units sensitivity",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/parameters/para_Number of hidden units_kucoin.png",
+  "desc": "Effect of hidden units on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 56,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Binance \u2014 Sequence length sensitivity",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/parameters/para_Sequence length_binance.png",
+  "desc": "Effect of sequence length on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 57,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Coinbase \u2014 Sequence length sensitivity",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/parameters/para_Sequence length_coinbase.png",
+  "desc": "Effect of sequence length on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 58,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Huobi (HTX) \u2014 Sequence length sensitivity",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/parameters/para_Sequence length_huobi.png",
+  "desc": "Effect of sequence length on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 59,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "Kraken \u2014 Sequence length sensitivity",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/parameters/para_Sequence length_kraken.png",
+  "desc": "Effect of sequence length on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 60,
+  "category": "parameters",
+  "categoryLabel": "Parameter Sensitivity",
+  "title": "KuCoin \u2014 Sequence length sensitivity",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/parameters/para_Sequence length_kucoin.png",
+  "desc": "Effect of sequence length on RMSE / MAE / MAPE."
+ },
+ {
+  "id": 61,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Binance \u2014 Birch clusters",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/clustering/Birch_binance.png",
+  "desc": "Birch clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 62,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Coinbase \u2014 Birch clusters",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/clustering/Birch_coinbase.png",
+  "desc": "Birch clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 63,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Huobi (HTX) \u2014 Birch clusters",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/clustering/Birch_huobi.png",
+  "desc": "Birch clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 64,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Kraken \u2014 Birch clusters",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/clustering/Birch_kraken.png",
+  "desc": "Birch clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 65,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "KuCoin \u2014 Birch clusters",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/clustering/Birch_kucoin.png",
+  "desc": "Birch clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 66,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Binance \u2014 DBSCAN clusters",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/clustering/DBSCAN_binance.png",
+  "desc": "DBSCAN clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 67,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Coinbase \u2014 DBSCAN clusters",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/clustering/DBSCAN_coinbase.png",
+  "desc": "DBSCAN clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 68,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Huobi (HTX) \u2014 DBSCAN clusters",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/clustering/DBSCAN_huobi.png",
+  "desc": "DBSCAN clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 69,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Kraken \u2014 DBSCAN clusters",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/clustering/DBSCAN_kraken.png",
+  "desc": "DBSCAN clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 70,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "KuCoin \u2014 DBSCAN clusters",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/clustering/DBSCAN_kucoin.png",
+  "desc": "DBSCAN clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 71,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Binance \u2014 K-Means clusters",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/clustering/K-Means_binance.png",
+  "desc": "K-Means clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 72,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Coinbase \u2014 K-Means clusters",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/clustering/K-Means_coinbase.png",
+  "desc": "K-Means clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 73,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Huobi (HTX) \u2014 K-Means clusters",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/clustering/K-Means_huobi.png",
+  "desc": "K-Means clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 74,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Kraken \u2014 K-Means clusters",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/clustering/K-Means_kraken.png",
+  "desc": "K-Means clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 75,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "KuCoin \u2014 K-Means clusters",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/clustering/K-Means_kucoin.png",
+  "desc": "K-Means clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 76,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Binance \u2014 OPTICS clusters",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/clustering/OPTICS_binance.png",
+  "desc": "OPTICS clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 77,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Coinbase \u2014 OPTICS clusters",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/clustering/OPTICS_coinbase.png",
+  "desc": "OPTICS clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 78,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Huobi (HTX) \u2014 OPTICS clusters",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/clustering/OPTICS_huobi.png",
+  "desc": "OPTICS clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 79,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "Kraken \u2014 OPTICS clusters",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/clustering/OPTICS_kraken.png",
+  "desc": "OPTICS clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 80,
+  "category": "clustering",
+  "categoryLabel": "Clustering",
+  "title": "KuCoin \u2014 OPTICS clusters",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/clustering/OPTICS_kucoin.png",
+  "desc": "OPTICS clustering of transaction volume over time (test split)."
+ },
+ {
+  "id": 81,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Binance \u2014 DE-LSTM+Attention forecast",
+  "exchange": "Binance",
+  "exchangeId": "binance",
+  "img": "/thesis_figures/deep_learning/de_lstm_prediction_binance.png",
+  "desc": "DE-tuned LSTM+Attention (units=104, seq_len=5, batch=51) predicted vs. actual with 3\u03c3 bounds."
+ },
+ {
+  "id": 82,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Coinbase \u2014 DE-LSTM+Attention forecast",
+  "exchange": "Coinbase",
+  "exchangeId": "coinbase",
+  "img": "/thesis_figures/deep_learning/de_lstm_prediction_coinbase.png",
+  "desc": "DE-tuned LSTM+Attention (units=104, seq_len=5, batch=51) predicted vs. actual with 3\u03c3 bounds."
+ },
+ {
+  "id": 83,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Huobi (HTX) \u2014 DE-LSTM+Attention forecast",
+  "exchange": "Huobi (HTX)",
+  "exchangeId": "huobi",
+  "img": "/thesis_figures/deep_learning/de_lstm_prediction_huobi.png",
+  "desc": "DE-tuned LSTM+Attention (units=104, seq_len=5, batch=51) predicted vs. actual with 3\u03c3 bounds."
+ },
+ {
+  "id": 84,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "Kraken \u2014 DE-LSTM+Attention forecast",
+  "exchange": "Kraken",
+  "exchangeId": "kraken",
+  "img": "/thesis_figures/deep_learning/de_lstm_prediction_kraken.png",
+  "desc": "DE-tuned LSTM+Attention (units=104, seq_len=5, batch=51) predicted vs. actual with 3\u03c3 bounds."
+ },
+ {
+  "id": 85,
+  "category": "deep_learning",
+  "categoryLabel": "Deep Learning",
+  "title": "KuCoin \u2014 DE-LSTM+Attention forecast",
+  "exchange": "KuCoin",
+  "exchangeId": "kucoin",
+  "img": "/thesis_figures/deep_learning/de_lstm_prediction_kucoin.png",
+  "desc": "DE-tuned LSTM+Attention (units=104, seq_len=5, batch=51) predicted vs. actual with 3\u03c3 bounds."
+ }
+]

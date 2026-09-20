@@ -87,7 +87,7 @@ class attention(Layer):
 
 
 def model_lstm_att(time_steps, input_dim):
-    K.clear_session()  # 清除之前的模型，省得压满内存
+    K.clear_session()  # clear previous model to free memory
     model_input = Input(shape=(time_steps, input_dim))
     x = LSTM(64, return_sequences=True)(model_input)
     x = attention()(x)
@@ -153,7 +153,7 @@ def lstm():
         seq_len = 10
         trainX, trainY, testX, testY = data_split(data, train_rate=train_rate, seq_len=seq_len)
         scaled_data = data.copy()
-        # 对每一列特征进行归一化
+        # normalize each feature column
         scaler = []
         for j in range(n_features):
             temp_scaler = MinMaxScaler(feature_range=(0, 1))
@@ -182,7 +182,7 @@ def lstm():
         print("testX2.shape")
         print(testX2.shape)
         history = model.fit(trainX2, trainY1, epochs=50, batch_size=64, validation_data=(testX2, testY1), verbose=2, shuffle=False)
-        # 绘制历史数据
+        # plot training history
         plt.figure()
         plt.plot(history.history['loss'], label='train')
         plt.plot(history.history['val_loss'], label='test')
