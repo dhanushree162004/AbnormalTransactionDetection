@@ -8,8 +8,8 @@ import time
 import matplotlib.dates as mdates
 import scienceplots
 
-# plt.rcParams['font.sans-serif'] = ['Times New Roman']  # Used to display labels correctly
-# plt.rcParams['axes.unicode_minus'] = False  # Used to display minus signs correctly
+plt.rcParams['font.sans-serif'] = ['DejaVu Sans']  # Used to display labels correctly
+plt.rcParams['axes.unicode_minus'] = False  # Used to display minus signs correctly
 font1 = {"family": "Helvetica", "weight": "normal", "size": 13}
 plt.style.use(["science", "no-latex"])
 

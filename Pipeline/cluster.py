@@ -10,8 +10,8 @@ from matplotlib import pyplot
 import sklearn
 
 import matplotlib.dates as mdates
-# plt.rcParams['font.sans-serif'] = ['Times New Roman']  # display labels correctly
-# plt.rcParams['axes.unicode_minus'] = False  # display the minus sign correctly
+plt.rcParams['font.sans-serif'] = ['DejaVu Sans']  # display labels correctly
+plt.rcParams['axes.unicode_minus'] = False  # display the minus sign correctly
 font1 = {'family': 'Microsoft YaHei',
          'weight': 'normal',
          'size': 13}

@@ -1,5 +1,5 @@
 """
-Regenerate all dashboard figures with English labels (no Chinese), saving them
+Regenerate all dashboard figures, saving them
 directly into the dashboard's public/thesis_figures with the existing filenames.
 
 Reuses the same architectures / split / scaling as compute_metrics.py.
